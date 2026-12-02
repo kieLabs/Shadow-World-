@@ -1,1 +1,2 @@
-5-Layer Monochrome Canvas Parallax active in js/renderer.js.
+The Forest environment is rendered from layered original procedural artwork in js/renderer.js.
+This keeps the first chapter lightweight and sharp across mobile and desktop resolutions.
